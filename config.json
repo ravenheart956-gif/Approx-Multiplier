@@ -1,0 +1,8 @@
+{
+  "DESIGN_NAME": "apmul",
+  "VERILOG_FILES": "dir::apmul.v",
+  "CLOCK_PORT": null,
+  "CLOCK_PERIOD": 10,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40
+}

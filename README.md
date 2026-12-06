@@ -150,9 +150,6 @@ To get the exact-multiplier baseline, run the same flow on an exact Wallace tree
 - Exact 4:2 compressors in the upper columns were not tried (full adders were used).
 - No application-level test (such as image smoothing with MSSIM) was run.
 
-## License
-
-Choose a license for the repository (MIT is common for student projects) and add it here.
 
 ## Author
 
